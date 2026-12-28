@@ -83,11 +83,24 @@ main{margin-top:calc(-1 * var(--header-height))}
 }
 
 
-/* Match the red band to the same 5% mobile side margins as the content. */
+
+/* Seamless, full-width moving event ticker. */
+.stripe{width:100%;max-width:100%;margin:0;height:47px;min-height:47px;padding:0;overflow:hidden;position:relative}
+.stripe .stripe-track{display:flex;flex:none;align-items:center;width:max-content;min-width:max-content;padding:0;gap:0;transform:none;animation:stripe-flow 26s linear infinite;will-change:transform}
+.stripe .stripe-group{display:flex;flex:none;align-items:center;justify-content:space-around;min-width:100vw;width:max-content;padding:0 12px;gap:24px;transform:none;line-height:1;white-space:nowrap}
+.stripe .stripe-group b{margin:0;flex:none}
+.stripe .stripe-static{display:none}
+@keyframes stripe-flow{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media(max-width:680px){
-  .stripe{width:90%;max-width:90%;margin:0 auto;min-height:36px;height:auto;padding:7px 0}
-  .stripe .stripe-mobile{padding:0 3%;gap:3px;font-size:clamp(10px,3vw,15px);letter-spacing:.15px}
-  .stripe-mobile b{font-size:clamp(8px,2.6vw,12px)}
+  .stripe{height:41px;min-height:41px}
+  .stripe .stripe-track{animation-duration:17s}
+  .stripe .stripe-group{font-size:18px;letter-spacing:.65px;gap:16px;padding:0 8px}
+  .stripe .stripe-group b{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){
+  .stripe .stripe-track{display:none}
+  .stripe .stripe-static{display:flex;align-items:center;justify-content:space-around;min-width:0;width:100%;gap:4px;padding:0 4%;transform:none;font-size:clamp(11px,3.3vw,22px);letter-spacing:.2px;white-space:normal;text-align:center;line-height:1.05}
+  .stripe .stripe-static b{font-size:clamp(9px,2.8vw,20px);margin:0}
 }
 
 </style>
@@ -104,7 +117,7 @@ main{margin-top:calc(-1 * var(--header-height))}
 </div>
 <div class="hero-bottom"><div class="hero-caption">DRIFT<span> / </span>CAR CULTURE<span> / </span>MUSIC</div><div class="hero-media-actions"><span class="photo-note">Imagem ilustrativa</span><button class="video-control" type="button" aria-label="Pausar vídeo" hidden><span aria-hidden="true">Ⅱ</span> <span class="video-label">Pausar</span></button></div></div>
 </section>
-<div class="stripe" aria-hidden="true"><div class="stripe-desktop">DRIFT <b>✦</b> CARRÕES <b>✦</b> ADRENALINA <b>✦</b> CULTURA AUTOMOTIVA <b>✦</b> DRIFT <b>✦</b> CARRÕES <b>✦</b> ADRENALINA <b>✦</b> CULTURA AUTOMOTIVA</div><div class="stripe-mobile"><span>DRIFT</span><b>✦</b><span>CARRÕES</span><b>✦</b><span>ADRENALINA</span><b>✦</b><span>CULTURA AUTOMOTIVA</span></div></div>
+<div class="stripe" aria-hidden="true"><div class="stripe-track"><div class="stripe-group"><span>DRIFT</span><b>✦</b><span>CARRÕES</span><b>✦</b><span>ADRENALINA</span><b>✦</b><span>CULTURA AUTOMOTIVA</span><b>✦</b><span>DRIFT</span><b>✦</b><span>CARRÕES</span><b>✦</b><span>ADRENALINA</span><b>✦</b><span>CULTURA AUTOMOTIVA</span><b>✦</b></div><div class="stripe-group"><span>DRIFT</span><b>✦</b><span>CARRÕES</span><b>✦</b><span>ADRENALINA</span><b>✦</b><span>CULTURA AUTOMOTIVA</span><b>✦</b><span>DRIFT</span><b>✦</b><span>CARRÕES</span><b>✦</b><span>ADRENALINA</span><b>✦</b><span>CULTURA AUTOMOTIVA</span><b>✦</b></div></div><div class="stripe-static"><span>DRIFT</span><b>✦</b><span>CARRÕES</span><b>✦</b><span>ADRENALINA</span><b>✦</b><span>CULTURA AUTOMOTIVA</span></div></div>
 <section class="section" id="eventos"><div class="section-head"><div><div class="eyebrow">AGENDA</div><h2>A próxima<br>largada<span>.</span></h2></div><p>Fique por dentro da programação e das próximas edições da Underground SP.</p></div>
 <div class="next-event"><div class="event-info"><div class="event-state"><span></span> AGUARDANDO ANÚNCIO</div><h3>O próximo encontro vem aí.</h3><p>Data, local e disponibilidade de ingressos serão divulgados pelos canais oficiais.</p><a class="btn primary" href="https://www.instagram.com/undergroundsp/" target="_blank" rel="noopener noreferrer">Acompanhar no Instagram</a></div><div class="event-art" aria-hidden="true"><div>UNDER<br>GROUND<span>SP.</span></div></div></div>
 <div class="past-title"><h3>Edições anteriores</h3><span>São Paulo e região</span></div>
