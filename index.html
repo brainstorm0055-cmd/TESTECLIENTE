@@ -36,6 +36,52 @@ main{margin-top:calc(-1 * var(--header-height))}
 @media(max-width:900px){.hero{height:calc(70vh + var(--header-height));min-height:calc(540px + var(--header-height))}}
 @media(max-width:680px){:root{--header-height:66px}.hero{height:100svh;min-height:calc(620px + var(--header-height));max-height:calc(730px + var(--header-height))}.header nav{background:rgba(18,18,20,.94)}}
 
+
+/* Narrow screens: preserve the full-width desktop layout, adapt mobile independently. */
+.stripe .stripe-mobile{display:none}
+@media(max-width:680px){
+  html,body{max-width:100%;overflow-x:clip}
+  .nav{gap:8px}
+  .header .logo{font-size:clamp(20px,5.7vw,25px)}
+  .header .top-ticket{padding:0 11px;white-space:nowrap}
+  .hamburger{padding:7px}
+  .hero{height:calc(100svh - 42px);min-height:560px;max-height:none}
+  .hero-content{padding:0 5% 84px}
+  .hero h1{font-size:clamp(54px,18vw,105px);line-height:.89;letter-spacing:-1.5px}
+  .hero .eyebrow{font-size:clamp(9px,2.65vw,11px);letter-spacing:1.4px}
+  .hero p{font-size:clamp(14px,3.95vw,16px);line-height:1.5}
+  .actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .actions .btn{min-width:0;min-height:48px;padding:8px 7px;font-size:clamp(11px,3.2vw,13px);line-height:1.2}
+  .hero-bottom{align-items:center;gap:9px;bottom:22px}
+  .hero-caption{font-size:clamp(8px,2.2vw,10px);letter-spacing:.65px;white-space:nowrap}
+  .hero-media-actions .photo-note{display:none}
+  .video-control{white-space:nowrap}
+  .stripe{min-height:42px;height:auto;padding:8px 0}
+  .stripe .stripe-desktop{display:none}
+  .stripe .stripe-mobile{display:flex;width:100%;min-width:0;justify-content:space-between;align-items:center;gap:4px;padding:0 4%;font-size:clamp(11px,3.3vw,17px);line-height:1.08;letter-spacing:.25px;word-spacing:normal;transform:none}
+  .stripe-mobile span{flex:0 0 auto}
+  .stripe-mobile span:last-child{min-width:0;flex:0 1 auto;white-space:normal;text-align:center}
+  .stripe-mobile b{margin:0;font-size:clamp(9px,3vw,13px);flex:none}
+  .section{padding:48px 5%}
+  .section h2{font-size:clamp(48px,13.5vw,65px)}
+  .next-event,.past-grid,.experience-grid,.contact,.social{min-width:0}
+  .event-info{padding:24px 20px}
+  .past{gap:12px;min-width:0}
+  .past>div:last-child,.social>div{min-width:0;overflow-wrap:anywhere}
+  .experience-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .experience-card{padding:20px 14px;min-height:0}
+  .experience-card h3{overflow-wrap:anywhere}
+  .social>span{flex-shrink:0}
+  .footer-inner{gap:10px}
+}
+@media(max-width:360px){
+  .hero h1{font-size:clamp(48px,17.5vw,63px)}
+  .experience-card{padding:18px 11px}
+  .experience-card p{font-size:14px}
+  .social{gap:8px;padding:14px 10px}
+  .social strong{font-size:13px}
+}
+
 </style>
 </head>
 <body>
@@ -50,7 +96,7 @@ main{margin-top:calc(-1 * var(--header-height))}
 </div>
 <div class="hero-bottom"><div class="hero-caption">DRIFT<span> / </span>CAR CULTURE<span> / </span>MUSIC</div><div class="hero-media-actions"><span class="photo-note">Imagem ilustrativa</span><button class="video-control" type="button" aria-label="Pausar vídeo" hidden><span aria-hidden="true">Ⅱ</span> <span class="video-label">Pausar</span></button></div></div>
 </section>
-<div class="stripe" aria-hidden="true"><div>DRIFT <b>✦</b> CARRÕES <b>✦</b> ADRENALINA <b>✦</b> CULTURA AUTOMOTIVA <b>✦</b> DRIFT <b>✦</b> CARRÕES <b>✦</b> ADRENALINA <b>✦</b> CULTURA AUTOMOTIVA</div></div>
+<div class="stripe" aria-hidden="true"><div class="stripe-desktop">DRIFT <b>✦</b> CARRÕES <b>✦</b> ADRENALINA <b>✦</b> CULTURA AUTOMOTIVA <b>✦</b> DRIFT <b>✦</b> CARRÕES <b>✦</b> ADRENALINA <b>✦</b> CULTURA AUTOMOTIVA</div><div class="stripe-mobile"><span>DRIFT</span><b>✦</b><span>CARRÕES</span><b>✦</b><span>ADRENALINA</span><b>✦</b><span>CULTURA AUTOMOTIVA</span></div></div>
 <section class="section" id="eventos"><div class="section-head"><div><div class="eyebrow">AGENDA</div><h2>A próxima<br>largada<span>.</span></h2></div><p>Fique por dentro da programação e das próximas edições da Underground SP.</p></div>
 <div class="next-event"><div class="event-info"><div class="event-state"><span></span> AGUARDANDO ANÚNCIO</div><h3>O próximo encontro vem aí.</h3><p>Data, local e disponibilidade de ingressos serão divulgados pelos canais oficiais.</p><a class="btn primary" href="https://www.instagram.com/undergroundsp/" target="_blank" rel="noopener noreferrer">Acompanhar no Instagram</a></div><div class="event-art" aria-hidden="true"><div>UNDER<br>GROUND<span>SP.</span></div></div></div>
 <div class="past-title"><h3>Edições anteriores</h3><span>São Paulo e região</span></div>
