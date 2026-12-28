@@ -82,6 +82,14 @@ main{margin-top:calc(-1 * var(--header-height))}
   .social strong{font-size:13px}
 }
 
+
+/* Match the red band to the same 5% mobile side margins as the content. */
+@media(max-width:680px){
+  .stripe{width:90%;max-width:90%;margin:0 auto;min-height:36px;height:auto;padding:7px 0}
+  .stripe .stripe-mobile{padding:0 3%;gap:3px;font-size:clamp(10px,3vw,15px);letter-spacing:.15px}
+  .stripe-mobile b{font-size:clamp(8px,2.6vw,12px)}
+}
+
 </style>
 </head>
 <body>
