@@ -24,13 +24,25 @@
 .hero-caption{font-size:9px;letter-spacing:.8px}
 }
 @media(prefers-reduced-motion:reduce){.hero-video{transition:none}}
+
+/* The actual opening video continues behind the translucent navigation. */
+:root{--header-height:82px}
+.header{height:var(--header-height);background:linear-gradient(90deg,rgba(12,12,15,.42),rgba(12,12,15,.25));border-bottom:1px solid #ffffff24;-webkit-backdrop-filter:blur(18px) saturate(1.15);backdrop-filter:blur(18px) saturate(1.15)}
+.header .logo,.header nav a{text-shadow:0 1px 9px #000a}
+.header nav{color:#fff}
+main{margin-top:calc(-1 * var(--header-height))}
+.hero{height:calc(min(720px,79vh) + var(--header-height));min-height:calc(570px + var(--header-height));padding-top:var(--header-height)}
+.hero-overlay{top:var(--header-height)}
+@media(max-width:900px){.hero{height:calc(70vh + var(--header-height));min-height:calc(540px + var(--header-height))}}
+@media(max-width:680px){:root{--header-height:66px}.hero{height:100svh;min-height:calc(620px + var(--header-height));max-height:calc(730px + var(--header-height))}.header nav{background:rgba(18,18,20,.94)}}
+
 </style>
 </head>
 <body>
 <header class="header"><div class="nav"><a class="logo" href="#inicio" aria-label="Underground SP, início">UNDERGROUND<span>SP<span class="dot">.</span></span></a><button class="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button><nav id="menu"><a href="#inicio">Início</a><a href="#eventos">Eventos</a><a href="#experiencias">Experiências</a><a href="#contato">Contato</a></nav><a class="btn primary top-ticket" href="#eventos">Ingressos</a></div></header>
 <main>
 <section class="hero" id="inicio">
-<div class="hero-image"></div><video class="hero-video" id="opening-video" aria-hidden="true" autoplay muted loop playsinline preload="metadata" disablepictureinpicture><source src="abertura-hd.mp4" type="video/mp4"></video><div class="hero-overlay"></div>
+<div class="hero-image"></div><video class="hero-video" id="opening-video" aria-hidden="true" autoplay muted loop playsinline preload="metadata" disablepictureinpicture><source src="abertura-aprimorada.webm" type='video/webm; codecs="av01.0.08M.08"'><source src="abertura-hd.mp4" type="video/mp4"></video><div class="hero-overlay"></div>
 <div class="hero-content"><div class="eyebrow"><span></span> CULTURA AUTOMOTIVA • SÃO PAULO</div>
 <h1>O ASFALTO<br>É NOSSO<span>.</span></h1>
 <p>Drift, motores e cultura automotiva. Uma experiência para quem vive a paixão por carros.</p>
