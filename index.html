@@ -6,35 +6,31 @@
 @media(max-width:900px){nav{gap:18px}.nav{gap:15px}.logo{font-size:24px}.experience-grid{grid-template-columns:repeat(2,1fr)}.section{padding:65px 5%}.hero-content{padding:20px 5% 80px}.hero-image{background-position:60% center}.hero{height:70vh;min-height:540px}h1{font-size:clamp(82px,12vw,120px)}.event-info{padding:25px}.event-info h3{font-size:39px}}@media(max-width:680px){.header{height:66px}.nav{padding:0 5%;gap:10px}.logo{font-size:25px}.top-ticket{font-size:12px;min-height:37px;padding:0 13px;margin-left:auto}.hamburger{order:3;background:none;border:0;display:grid;gap:4px;padding:8px;cursor:pointer}.hamburger i{width:21px;height:2px;background:white;display:block}nav{display:none;position:absolute;top:66px;left:0;right:0;background:#141416;flex-direction:column;padding:25px 5%;border-bottom:1px solid #303031;gap:25px}nav.open{display:flex}.hero{min-height:620px;height:calc(100svh - 66px);max-height:730px;align-items:end}.hero-image{background-position:63% center}.hero-overlay{background:linear-gradient(0deg,#09090cee 5%,#0b0b0dc9 35%,#0b0b0d20 82%),linear-gradient(90deg,#0b0b0d36,transparent)}.hero-content{margin:0;padding:0 5% 95px}h1{font-size:clamp(77px,16.4vw,108px);margin:17px 0 18px;letter-spacing:-1.7px}.hero .eyebrow{font-size:11px}.hero p{font-size:16px;max-width:100%;line-height:1.55}.actions{margin-top:24px;gap:8px}.actions .btn{font-size:13px;min-height:48px;padding:0 17px;flex:auto}.hero-bottom{left:5%;right:5%;bottom:23px}.hero-caption{font-size:10px;letter-spacing:1px}.hero-caption span{margin:0 2px}.photo-note{font-size:10px}.stripe{height:41px}.section{padding:54px 5%}.section-head{flex-direction:column;align-items:start;gap:16px;margin-bottom:25px}.section-head>p{font-size:15px}.section h2{font-size:65px}.next-event{grid-template-columns:1fr}.event-art{min-height:200px;order:-1}.event-art div{font-size:83px}.event-info h3{font-size:37px}.past-grid{grid-template-columns:1fr}.past-title{margin-top:32px}.past-title>span{font-size:12px}.past{padding:18px;gap:14px}.date{padding-right:14px;min-width:76px}.experience-grid{gap:10px}.experience-card{padding:21px 15px;min-height:220px}.experience-card h3{font-size:22px}.experience-card p{font-size:15px}.contact{grid-template-columns:1fr;gap:25px}.social{padding:16px 12px;gap:9px}.social strong{font-size:14px}.social>span{font-size:12px}.footer-inner{align-items:start;flex-direction:column;gap:12px}.footer-bottom{font-size:11px}.footer-inner .logo{font-size:25px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
-/* Video hero: full portrait on wide screens, immersive on smartphones. */
+/* Video hero: immersive full-bleed video on desktop and mobile. */
 .hero-image{z-index:-4}
-.hero-ambient,.hero-video{position:absolute;display:block;height:100%;top:0;pointer-events:none;opacity:0;transition:opacity .5s ease}
-.hero-ambient{left:0;width:100%;object-fit:cover;object-position:center;filter:blur(27px) saturate(.88) brightness(.64);transform:scale(1.1);z-index:-3}
-.hero-video{right:4%;width:58%;object-fit:contain;object-position:center;z-index:-2}
-.hero.video-ready .hero-ambient{opacity:1}
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 49%;display:block;pointer-events:none;opacity:0;transition:opacity .5s ease;z-index:-2}
 .hero.video-ready .hero-video{opacity:1}
 .hero.video-ready .hero-image{background:#0c0c0d}
-.hero.video-ready .hero-overlay{background:linear-gradient(90deg,rgba(7,7,9,.97) 0%,rgba(7,7,9,.86) 25%,rgba(7,7,9,.48) 48%,rgba(7,7,9,0) 70%,rgba(7,7,9,.15) 100%),linear-gradient(0deg,#0c0c0d 0%,transparent 18%)}
+.hero.video-ready .hero-overlay{background:linear-gradient(90deg,rgba(7,7,9,.92) 0%,rgba(7,7,9,.72) 25%,rgba(7,7,9,.38) 47%,rgba(7,7,9,.05) 73%,rgba(7,7,9,.08) 100%),linear-gradient(0deg,#0c0c0d 0%,transparent 19%)}
 .hero-media-actions{display:flex;align-items:center;gap:12px}
 .video-control{background:#09090c99;border:1px solid #ffffff6b;border-radius:4px;color:#fff;padding:8px 12px;font-weight:700;cursor:pointer;font-size:12px;display:flex;align-items:center;gap:6px}
 .video-control[hidden]{display:none}
 .video-control:hover{background:#151515}
 @media(max-width:680px){
-.hero-ambient{display:none}
 .hero-video{right:0;width:100%;object-fit:cover;object-position:center}
 .hero.video-ready .hero-overlay{background:linear-gradient(0deg,#09090cee 0%,#0b0b0dc9 32%,#0b0b0d33 72%,#0b0b0d15 100%)}
 .hero-media-actions{gap:7px}
 .video-control{padding:6px 8px;font-size:11px}
 .hero-caption{font-size:9px;letter-spacing:.8px}
 }
-@media(prefers-reduced-motion:reduce){.hero-ambient,.hero-video{transition:none}}
+@media(prefers-reduced-motion:reduce){.hero-video{transition:none}}
 </style>
 </head>
 <body>
 <header class="header"><div class="nav"><a class="logo" href="#inicio" aria-label="Underground SP, início">UNDERGROUND<span>SP<span class="dot">.</span></span></a><button class="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button><nav id="menu"><a href="#inicio">Início</a><a href="#eventos">Eventos</a><a href="#experiencias">Experiências</a><a href="#contato">Contato</a></nav><a class="btn primary top-ticket" href="#eventos">Ingressos</a></div></header>
 <main>
 <section class="hero" id="inicio">
-<div class="hero-image"></div><video class="hero-ambient" aria-hidden="true" muted playsinline loop preload="none"></video><video class="hero-video" id="opening-video" aria-hidden="true" autoplay muted loop playsinline preload="metadata" disablepictureinpicture><source src="abertura.mp4" type="video/mp4"></video><div class="hero-overlay"></div>
+<div class="hero-image"></div><video class="hero-video" id="opening-video" aria-hidden="true" autoplay muted loop playsinline preload="metadata" disablepictureinpicture><source src="abertura.mp4" type="video/mp4"></video><div class="hero-overlay"></div>
 <div class="hero-content"><div class="eyebrow"><span></span> CULTURA AUTOMOTIVA • SÃO PAULO</div>
 <h1>O ASFALTO<br>É NOSSO<span>.</span></h1>
 <p>Drift, motores e cultura automotiva. Uma experiência para quem vive a paixão por carros.</p>
@@ -56,21 +52,15 @@
 toggle.addEventListener('click',()=>{const expanded=toggle.getAttribute('aria-expanded')==='true';toggle.setAttribute('aria-expanded',String(!expanded));toggle.setAttribute('aria-label',expanded?'Abrir menu':'Fechar menu');menu.classList.toggle('open',!expanded)});
 menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label','Abrir menu');menu.classList.remove('open')}));
 
-const hero=document.querySelector('.hero'), foreground=document.querySelector('.hero-video'), ambient=document.querySelector('.hero-ambient'), control=document.querySelector('.video-control'), note=document.querySelector('.photo-note');
+const hero=document.querySelector('.hero'), foreground=document.querySelector('.hero-video'), control=document.querySelector('.video-control'), note=document.querySelector('.photo-note');
 const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
-const isDesktop=window.matchMedia('(min-width:681px)');
-foreground.muted=true;ambient.muted=true;
-let userPaused=false;
-function syncAmbient(){if(isDesktop.matches&&!reduced.matches&&!userPaused&&!foreground.paused){if(!ambient.getAttribute('src'))ambient.src='abertura.mp4';if(Math.abs(ambient.currentTime-foreground.currentTime)>1.3)ambient.currentTime=foreground.currentTime;ambient.play().catch(()=>{});}else{ambient.pause();}}
+foreground.muted=true;
 function reveal(){hero.classList.add('video-ready');note.textContent='Vídeo do evento';control.hidden=false;}
 function setControl(){const paused=foreground.paused;control.querySelector('.video-label').textContent=paused?'Reproduzir':'Pausar';control.firstElementChild.textContent=paused?'▶':'Ⅱ';control.setAttribute('aria-label',paused?'Reproduzir vídeo':'Pausar vídeo');}
-foreground.addEventListener('playing',()=>{reveal();setControl();syncAmbient()});
-foreground.addEventListener('pause',()=>{ambient.pause();setControl()});
+foreground.addEventListener('playing',()=>{reveal();setControl()});
+foreground.addEventListener('pause',setControl);
 foreground.addEventListener('loadeddata',()=>{control.hidden=false;setControl();if(reduced.matches){foreground.pause();}else{foreground.play().catch(()=>{})}});
-foreground.addEventListener('timeupdate',()=>{if(isDesktop.matches&&!foreground.paused&&!ambient.paused&&Math.abs(ambient.currentTime-foreground.currentTime)>1.8)ambient.currentTime=foreground.currentTime});
-ambient.addEventListener('loadedmetadata',()=>{if(Number.isFinite(foreground.currentTime))ambient.currentTime=foreground.currentTime});
-control.addEventListener('click',()=>{if(foreground.paused){userPaused=false;foreground.play().catch(()=>{});}else{userPaused=true;foreground.pause();}});
-isDesktop.addEventListener('change',syncAmbient);
+control.addEventListener('click',()=>{if(foreground.paused){foreground.play().catch(()=>{});}else{foreground.pause();}});
 if(reduced.matches){foreground.autoplay=false;foreground.pause();}
 </script>
 </body></html>
